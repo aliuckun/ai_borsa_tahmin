@@ -1,0 +1,11 @@
+pandas
+pandas_ta
+yfinance
+pyyaml
+requests
+logging
+ta
+numpy
+scikit-learn
+tensorflow
+matplotlib
